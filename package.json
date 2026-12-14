@@ -1,0 +1,9 @@
+{
+  "name": "bist-yapi-usd",
+  "version": "1.0.0",
+  "description": "BIST Yapı ve Dolar Trendi (CAT, Haftalık Blok, Model A/B, 3 Dönemli Tarayıcı) - Yerel TradingView Alternatifi",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
